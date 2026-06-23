@@ -1,0 +1,36 @@
+# Model (ukuran besar, upload manual di app)
+*.pth
+*.pkl
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Data & output
+*.tif
+*.tiff
+*.npy
+patches/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/secrets.toml
